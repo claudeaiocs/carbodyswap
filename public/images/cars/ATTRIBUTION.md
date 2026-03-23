@@ -24,3 +24,7 @@ All car images sourced from Wikimedia Commons under Creative Commons licenses.
 | ford-mustang-1.jpg | Wikimedia Commons - 1965 Ford Mustang | CC BY-SA |
 | pontiac-fiero.jpg | Wikimedia Commons - Fiero88 | CC BY-SA |
 | fiat-x19.jpg | Wikimedia Commons - 1978 FIAT X1-9 | CC BY-SA 3.0 |
+| ford-sierra.jpg | Wikimedia Commons - Black Ford Sierra 2,0i (side) | CC BY-SA |
+| bmw-e36.jpg | Wikimedia Commons - BMW M3 Coupé E36 | CC BY 2.0 |
+| ford-escort-mk2.jpg | Wikimedia Commons - 1978 Ford Escort RS2000 | CC BY-SA |
+| volvo-p1800.jpg | Wikimedia Commons - ST1 Volvo P1800 (The Saint) | CC BY-SA |
