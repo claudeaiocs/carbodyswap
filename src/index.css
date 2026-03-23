@@ -1,0 +1,48 @@
+@import "tailwindcss";
+
+@theme {
+  --color-carbon-950: #0a0a0f;
+  --color-carbon-900: #111118;
+  --color-carbon-800: #1a1a24;
+  --color-carbon-700: #252532;
+  --color-carbon-600: #363648;
+  --color-carbon-500: #52526a;
+  --color-carbon-400: #7a7a96;
+  --color-carbon-300: #a0a0b8;
+  --color-carbon-200: #c4c4d4;
+  --color-carbon-100: #e2e2ec;
+
+  --color-race-red: #e63946;
+  --color-race-green: #2ecc71;
+  --color-race-amber: #f39c12;
+  --color-race-blue: #3498db;
+  --color-race-cyan: #00d4ff;
+}
+
+html {
+  background-color: var(--color-carbon-950);
+  color: var(--color-carbon-100);
+}
+
+body {
+  margin: 0;
+  font-family: 'Inter', system-ui, -apple-system, sans-serif;
+}
+
+#root {
+  min-height: 100vh;
+}
+
+::-webkit-scrollbar {
+  width: 8px;
+}
+::-webkit-scrollbar-track {
+  background: var(--color-carbon-900);
+}
+::-webkit-scrollbar-thumb {
+  background: var(--color-carbon-600);
+  border-radius: 4px;
+}
+::-webkit-scrollbar-thumb:hover {
+  background: var(--color-carbon-500);
+}
